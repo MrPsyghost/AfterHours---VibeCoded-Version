@@ -1,0 +1,6 @@
+flask
+flask-socketio
+simple-websocket
+requests
+prompt_toolkit
+pyinstaller
