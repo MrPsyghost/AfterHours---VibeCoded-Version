@@ -1,5 +1,6 @@
 .vscode
 client
 server/build
-server/AfterHours Server.spec
+server/AfterHours-Server.spec
 server/.venv
+cmd.txt

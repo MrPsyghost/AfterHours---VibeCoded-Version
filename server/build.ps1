@@ -3,7 +3,7 @@ $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 
 $Python = ".\.venv\Scripts\python.exe"
-$AppName = "AfterHours Server"
+$AppName = "AfterHours-Server"
 
 if (-not (Test-Path $Python)) {
     throw "Virtual environment is missing."
